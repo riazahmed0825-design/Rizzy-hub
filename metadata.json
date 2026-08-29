@@ -1,0 +1,6 @@
+{
+  "name": "WiFi Password Dictionary",
+  "description": "A comprehensive Wi-Fi password dictionary and vault to securely store, categorize, analyze password strength, and generate QR codes for fast sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
